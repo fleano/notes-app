@@ -1,0 +1,51 @@
+# =========================================================================
+# Java / Compiled Binaries
+# =========================================================================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+
+# =========================================================================
+# NetBeans IDE Specific
+# =========================================================================
+**/nbproject/private/
+**/nbproject/Makefile-*.mk
+**/nbproject/Package-*.bash
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+nbactions.xml
+
+# =========================================================================
+# Tomcat / Application Server
+# =========================================================================
+# If you keep a local Tomcat instance within your project directory
+apache-tomcat-*/
+tomcat-*/
+*.log
+logs/
+work/
+temp/
+
+
+
+# =========================================================================
+# Operating System Files
+# =========================================================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
